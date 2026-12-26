@@ -16,8 +16,6 @@ body {
 }
 
 
-/* Header */
-
 header {
     width: 92%;
     max-width: 1150px;
@@ -52,7 +50,6 @@ nav a:hover {
 }
 
 
-/* Main */
 
 main {
     width: 92%;
@@ -84,7 +81,6 @@ h2 {
 }
 
 
-/* Recommended anime */
 
 .anime-list {
     display: flex;
@@ -130,7 +126,7 @@ h2 {
 }
 
 
-/* My Anime */
+
 
 #anime-list {
     padding-top: 20px;
@@ -141,12 +137,6 @@ h2 {
 }
 
 
-/*
-    This is intentionally NOT a card grid.
-
-    The anime are arranged like a personal
-    collection rather than a website template.
-*/
 
 .watch-list {
     margin-top: 50px;
@@ -267,8 +257,6 @@ h2 {
 }
 
 
-/* Footer */
-
 footer {
     width: 92%;
     max-width: 1150px;
@@ -280,8 +268,6 @@ footer {
     color: #666;
 }
 
-
-/* Mobile */
 
 @media (max-width: 750px) {
 
