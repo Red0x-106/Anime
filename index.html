@@ -21,6 +21,29 @@
         </nav>
     </header>
 
+    <<div class="music-player">
+    <button id="musicButton">▶ Music</button>
+
+    <audio id="music">
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<script>
+    const music = document.getElementById("music");
+    const button = document.getElementById("musicButton");
+
+    button.addEventListener("click", function () {
+        if (music.paused) {
+            music.play();
+            button.textContent = "Ⅱ Music";
+        } else {
+            music.pause();
+            button.textContent = "▶ Music";
+        }
+    });
+</script>
+
 
     <main>
 
@@ -396,7 +419,7 @@
 
 
     <footer>
-        <p>Made by Redox</p>
+        <p>Made by red0x</p>
     </footer>
 
 </body>

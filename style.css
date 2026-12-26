@@ -9,310 +9,310 @@ html {
 }
 
 body {
-    background: #111;
-    color: #222;
+    background: #6e6d6c;
+    color: #20201e;
     font-family: Arial, sans-serif;
-    line-height: 1.6;
+    line-height: 1.5;
 }
-
 
 header {
     width: 92%;
-    max-width: 1150px;
-    margin: 30px auto 0;
-    background: #fff;
-    border: 3px solid #222;
-    padding: 35px 45px;
+    max-width: 1250px;
+    margin: 25px auto 0;
+    padding: 38px 20px 25px;
+    border-bottom: 2px solid #20201e;
 }
 
 header h1 {
-    font-size: 44px;
-    margin-bottom: 4px;
+    font-size: 64px;
+    line-height: 0.9;
+    letter-spacing: -4px;
 }
 
-header p {
-    color: #666;
+header > p {
+    margin-top: 14px;
+    color: #343431;
+    font-size: 15px;
 }
 
 nav {
-    margin-top: 25px;
+    margin-top: 28px;
 }
 
 nav a {
-    color: #222;
+    color: #20201e;
     text-decoration: none;
-    margin-right: 25px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #05a9d4;
+    font-size: 14px;
+    margin-right: 28px;
 }
 
 
+.music-player {
+    width: 92%;
+    max-width: 1250px;
+    margin: 20px auto 0;
+    padding-left: 20px;
+}
+
+#musicButton {
+    border: 2px solid #20201e;
+    background: #20201e;
+    color: #d7d4cc;
+    padding: 10px 18px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
 
 main {
     width: 92%;
-    max-width: 1150px;
-    margin: 20px auto;
-    background: #fff;
-    border: 3px solid #222;
-    padding: 50px;
+    max-width: 1250px;
+    margin: auto;
 }
 
 section {
-    margin-bottom: 80px;
-}
-
-section:last-child {
-    margin-bottom: 0;
+    padding: 95px 20px;
 }
 
 h2 {
-    font-size: 32px;
-    margin-bottom: 10px;
-    border-left: 7px solid #05bbed;
-    padding-left: 12px;
+    font-size: 40px;
+    line-height: 1;
+    letter-spacing: -1.8px;
+    margin-bottom: 14px;
 }
 
 .intro {
-    color: #666;
-    margin-bottom: 35px;
+    max-width: 650px;
+    color: #393936;
+    font-size: 15px;
+    margin-bottom: 50px;
 }
-
-
 
 .anime-list {
-    display: flex;
-    flex-direction: column;
-    gap: 45px;
+    border-top: 1px solid #474742;
 }
-
 .anime {
+    position: relative;
     display: flex;
-    align-items: flex-start;
-    gap: 30px;
-    padding-bottom: 40px;
-    border-bottom: 2px solid #ddd;
+    align-items: center;
+    gap: 65px;
+    min-height: 400px;
+    padding: 55px 25px;
+    border-bottom: 1px solid #343431;
 }
 
-.anime:last-child {
-    border-bottom: none;
+.anime:nth-child(odd) {
+    padding-left: 20px;
+    padding-right: 120px;
 }
-
 .anime img {
-    width: 190px;
-    height: 265px;
+    width: 210px;
+    height: 300px;
+
     object-fit: cover;
+
+    border: 3px solid #20201e;
+
     flex-shrink: 0;
 }
 
+.anime:nth-child(1) {
+    padding-top: 65px;
+}
+.anime:nth-child(1) img {
+    transform: rotate(-1.3deg);
+}
+.anime:nth-child(2) {
+    padding-bottom: 65px;
+}
+.anime:nth-child(2) img {
+    transform: rotate(1.4deg);
+}
+
+.anime:nth-child(3) {
+    padding-top: 45px;
+}
+.anime:nth-child(3) img {
+    transform: rotate(-0.8deg);
+}
+.anime:nth-child(4) {
+    padding-bottom: 70px;
+}
+.anime:nth-child(4) img {
+    transform: rotate(1.1deg);
+}
+.anime:nth-child(5) {
+    padding-top: 70px;
+}
+.anime:nth-child(5) img {
+    transform: rotate(-1deg);
+}
+.anime:nth-child(6) img {
+    transform: rotate(0.8deg);
+}
+
 .anime-info {
-    padding-top: 5px;
     max-width: 650px;
 }
 
 .anime-info h3 {
-    font-size: 28px;
-    margin-bottom: 8px;
+    font-size: 34px;
+    line-height: 1.05;
+    margin-bottom: 14px;
 }
 
 .anime-info p {
-    margin-bottom: 13px;
+    margin-bottom: 15px;
+}
+
+.anime-info p:first-of-type {
+    color: #373734;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
 }
 
 .anime-info strong {
-    color: #078eaf;
+    color: #20201e;
+}
+.anime::before {
+    position: absolute;
+    top: 25px;
+
+    color: #41413d;
+    font-size: 11px;
+}
+.anime:nth-child(odd)::before {
+    left: 22px;
+}
+.anime:nth-child(even)::before {
+    right: 22px;
+}
+.anime:nth-child(1)::before {
+    content: "01";
+}
+.anime:nth-child(2)::before {
+    content: "02";
+}
+.anime:nth-child(3)::before {
+    content: "03";
+}
+.anime:nth-child(4)::before {
+    content: "04";
+}
+.anime:nth-child(5)::before {
+    content: "05";
+}
+.anime:nth-child(6)::before {
+    content: "06";
 }
 
-
-
-
 #anime-list {
-    padding-top: 20px;
+    margin-top: 40px;
+    padding-top: 100px;
+
+    border-top: 2px solid #20201e;
 }
 
 #anime-list h2 {
-    margin-bottom: 5px;
-}
-
-
-
-.watch-list {
-    margin-top: 50px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-start;
-    gap: 55px 35px;
-    padding: 10px 20px 30px;
-}
-
-.watch-item {
-    width: 150px;
-    position: relative;
-}
-
-.watch-item:nth-child(2) {
-    margin-top: 35px;
-}
-
-.watch-item:nth-child(3) {
-    margin-top: -15px;
-}
-
-.watch-item:nth-child(4) {
-    margin-top: 45px;
-}
-
-.watch-item:nth-child(5) {
-    margin-top: 10px;
-}
-
-.watch-item:nth-child(6) {
-    margin-top: -25px;
-}
-
-.watch-item:nth-child(7) {
-    margin-top: 30px;
-}
-
-.watch-item:nth-child(8) {
-    margin-top: -10px;
-}
-
-.watch-item:nth-child(9) {
-    margin-top: 40px;
-}
-
-.watch-item:nth-child(10) {
-    margin-top: 0;
-}
-
-.watch-item:nth-child(11) {
-    margin-top: -20px;
-}
-
-.watch-item:nth-child(12) {
-    margin-top: 35px;
-}
-
-.watch-item:nth-child(13) {
+    font-size: 46px;
     margin-top: 5px;
 }
 
-.watch-item:nth-child(14) {
-    margin-top: 45px;
+#anime-list .intro {
+    max-width: 600px;
 }
 
-.watch-item:nth-child(15) {
-    margin-top: -15px;
+.watch-list {
+    margin-top: 65px;
+}
+.watch-item {
+    display: grid;
+    grid-template-columns: 120px 1fr 160px 120px;
+    align-items: center;
+    min-height: 150px;
+    padding: 18px 22px;
+    border-top: 1px solid #343431;
+    column-gap: 25px;
 }
 
-.watch-item:nth-child(16) {
-    margin-top: 25px;
-}
 
-.watch-item:nth-child(17) {
-    margin-top: -10px;
+.watch-item:nth-child(2n) {
+    background: #797874;
 }
-
-.watch-item:nth-child(18) {
-    margin-top: 40px;
+.watch-item:nth-child(3n) {
+    margin-left: 45px;
 }
-
-.watch-item:nth-child(19) {
-    margin-top: 0;
+.watch-item:nth-child(4n) {
+    margin-right: 35px;
 }
-
-.watch-item:nth-child(20) {
-    margin-top: 30px;
+.watch-item:nth-child(5n) {
+    margin-left: 18px;
+}
+.watch-item:nth-child(7n) {
+    margin-right: 55px;
 }
 
 .watch-item img {
-    width: 150px;
-    height: 215px;
+    width: 90px;
+    height: 125px;
+
     object-fit: cover;
-    display: block;
-    border: 2px solid #222;
+
+    border: 3px solid #20201e;
 }
+
+.watch-item:nth-child(3n) img {
+    transform: rotate(-1.2deg);
+}
+
+.watch-item:nth-child(4n) img {
+    transform: rotate(1.2deg);
+}
+
+.watch-item:nth-child(6n) img {
+    transform: rotate(-0.7deg);
+}
+
 
 .watch-item h3 {
-    font-size: 17px;
-    margin-top: 10px;
-    line-height: 1.25;
+    font-size: 24px;
+    font-weight: normal;
+    line-height: 1.1;
 }
+
 
 .watch-item p {
+    color: #363633;
     font-size: 13px;
-    color: #666;
-    margin-top: 3px;
 }
 
-.watch-item:hover img {
-    transform: translateY(-4px);
+.watch-item p:nth-of-type(1)::before {
+    content: "STATUS ";
+    color: #4b4b47;
+    font-size: 9px;
+    letter-spacing: 1px;
 }
 
-.watch-item img {
-    transition: transform 0.15s ease;
+.watch-item p:nth-of-type(2)::before {
+    content: "RATING ";
+    color: #4b4b47;
+    font-size: 9px;
+    letter-spacing: 1px;
 }
-
 
 footer {
     width: 92%;
-    max-width: 1150px;
-    margin: 20px auto 30px;
-    background: #fff;
-    border: 3px solid #222;
-    padding: 20px;
-    text-align: center;
-    color: #666;
+    max-width: 1250px;
+
+    margin: 40px auto 30px;
+
+    padding: 28px 20px;
+
+    border-top: 2px solid #20201e;
+
+    color: #3d3d39;
+    font-size: 13px;
 }
 
 
-@media (max-width: 750px) {
-
-    header,
-    main,
-    footer {
-        width: 95%;
-    }
-
-    header {
-        padding: 25px;
-    }
-
-    main {
-        padding: 30px 25px;
-    }
-
-    header h1 {
-        font-size: 36px;
-    }
-
-    .anime {
-        flex-direction: column;
-    }
-
-    .anime img {
-        width: 160px;
-        height: 225px;
-    }
-
-    .watch-list {
-        gap: 40px 25px;
-        padding: 10px 0;
-    }
-
-    .watch-item {
-        width: 130px;
-    }
-
-    .watch-item img {
-        width: 130px;
-        height: 185px;
-    }
-
-    .watch-item:nth-child(n) {
-        margin-top: 0;
-    }
-}
