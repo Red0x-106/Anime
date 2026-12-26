@@ -1,0 +1,332 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #111;
+    color: #222;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+/* Header */
+
+header {
+    width: 92%;
+    max-width: 1150px;
+    margin: 30px auto 0;
+    background: #fff;
+    border: 3px solid #222;
+    padding: 35px 45px;
+}
+
+header h1 {
+    font-size: 44px;
+    margin-bottom: 4px;
+}
+
+header p {
+    color: #666;
+}
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: #222;
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #05a9d4;
+}
+
+
+/* Main */
+
+main {
+    width: 92%;
+    max-width: 1150px;
+    margin: 20px auto;
+    background: #fff;
+    border: 3px solid #222;
+    padding: 50px;
+}
+
+section {
+    margin-bottom: 80px;
+}
+
+section:last-child {
+    margin-bottom: 0;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    border-left: 7px solid #05bbed;
+    padding-left: 12px;
+}
+
+.intro {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+
+/* Recommended anime */
+
+.anime-list {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.anime {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding-bottom: 40px;
+    border-bottom: 2px solid #ddd;
+}
+
+.anime:last-child {
+    border-bottom: none;
+}
+
+.anime img {
+    width: 190px;
+    height: 265px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.anime-info {
+    padding-top: 5px;
+    max-width: 650px;
+}
+
+.anime-info h3 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.anime-info p {
+    margin-bottom: 13px;
+}
+
+.anime-info strong {
+    color: #078eaf;
+}
+
+
+/* My Anime */
+
+#anime-list {
+    padding-top: 20px;
+}
+
+#anime-list h2 {
+    margin-bottom: 5px;
+}
+
+
+/*
+    This is intentionally NOT a card grid.
+
+    The anime are arranged like a personal
+    collection rather than a website template.
+*/
+
+.watch-list {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 55px 35px;
+    padding: 10px 20px 30px;
+}
+
+.watch-item {
+    width: 150px;
+    position: relative;
+}
+
+.watch-item:nth-child(2) {
+    margin-top: 35px;
+}
+
+.watch-item:nth-child(3) {
+    margin-top: -15px;
+}
+
+.watch-item:nth-child(4) {
+    margin-top: 45px;
+}
+
+.watch-item:nth-child(5) {
+    margin-top: 10px;
+}
+
+.watch-item:nth-child(6) {
+    margin-top: -25px;
+}
+
+.watch-item:nth-child(7) {
+    margin-top: 30px;
+}
+
+.watch-item:nth-child(8) {
+    margin-top: -10px;
+}
+
+.watch-item:nth-child(9) {
+    margin-top: 40px;
+}
+
+.watch-item:nth-child(10) {
+    margin-top: 0;
+}
+
+.watch-item:nth-child(11) {
+    margin-top: -20px;
+}
+
+.watch-item:nth-child(12) {
+    margin-top: 35px;
+}
+
+.watch-item:nth-child(13) {
+    margin-top: 5px;
+}
+
+.watch-item:nth-child(14) {
+    margin-top: 45px;
+}
+
+.watch-item:nth-child(15) {
+    margin-top: -15px;
+}
+
+.watch-item:nth-child(16) {
+    margin-top: 25px;
+}
+
+.watch-item:nth-child(17) {
+    margin-top: -10px;
+}
+
+.watch-item:nth-child(18) {
+    margin-top: 40px;
+}
+
+.watch-item:nth-child(19) {
+    margin-top: 0;
+}
+
+.watch-item:nth-child(20) {
+    margin-top: 30px;
+}
+
+.watch-item img {
+    width: 150px;
+    height: 215px;
+    object-fit: cover;
+    display: block;
+    border: 2px solid #222;
+}
+
+.watch-item h3 {
+    font-size: 17px;
+    margin-top: 10px;
+    line-height: 1.25;
+}
+
+.watch-item p {
+    font-size: 13px;
+    color: #666;
+    margin-top: 3px;
+}
+
+.watch-item:hover img {
+    transform: translateY(-4px);
+}
+
+.watch-item img {
+    transition: transform 0.15s ease;
+}
+
+
+/* Footer */
+
+footer {
+    width: 92%;
+    max-width: 1150px;
+    margin: 20px auto 30px;
+    background: #fff;
+    border: 3px solid #222;
+    padding: 20px;
+    text-align: center;
+    color: #666;
+}
+
+
+/* Mobile */
+
+@media (max-width: 750px) {
+
+    header,
+    main,
+    footer {
+        width: 95%;
+    }
+
+    header {
+        padding: 25px;
+    }
+
+    main {
+        padding: 30px 25px;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    .anime {
+        flex-direction: column;
+    }
+
+    .anime img {
+        width: 160px;
+        height: 225px;
+    }
+
+    .watch-list {
+        gap: 40px 25px;
+        padding: 10px 0;
+    }
+
+    .watch-item {
+        width: 130px;
+    }
+
+    .watch-item img {
+        width: 130px;
+        height: 185px;
+    }
+
+    .watch-item:nth-child(n) {
+        margin-top: 0;
+    }
+}
